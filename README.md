@@ -13,6 +13,7 @@ In addition to my professional work, I'm highly involved in the tech community. 
 #### 📗 Recent blog posts
 
 <!--START_SECTION:feed-->
+* [Rotating, skewing, and filtering images](https:&#x2F;&#x2F;www.meziantou.net&#x2F;rotating-skewing-and-filtering-images.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Drawing shapes and text on images](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-drawing-shapes-and-text-on-images.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Reading, converting, and resizing images](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-reading-converting-and-resizing-images.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Image processing in .NET without native dependencies](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-image-processing-in-dotnet-without-native-dependencies.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
@@ -22,7 +23,6 @@ In addition to my professional work, I'm highly involved in the tech community. 
 * [Following a slow request across services with Aspire and an AI agent](https:&#x2F;&#x2F;www.meziantou.net&#x2F;following-a-slow-request-across-services-with-aspire-and-an-ai-agent.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Finding slow requests with Aspire and an AI agent](https:&#x2F;&#x2F;www.meziantou.net&#x2F;finding-slow-requests-with-aspire-and-an-ai-agent.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Debugging a running .NET application with WinDbg and an AI agent](https:&#x2F;&#x2F;www.meziantou.net&#x2F;debugging-a-running-dotnet-application-with-windbg-and-an-ai-agent.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
-* [Finding a leak rooted by an event handler or a timer with an AI agent](https:&#x2F;&#x2F;www.meziantou.net&#x2F;finding-a-leak-rooted-by-an-event-handler-or-a-timer-with-an-ai-agent.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 <!--END_SECTION:feed-->
 
 [Checkout out my complete list of blog entries!](https://www.meziantou.net/archives.htm)
