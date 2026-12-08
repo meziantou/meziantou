@@ -13,6 +13,7 @@ In addition to my professional work, I'm highly involved in the tech community. 
 #### 📗 Recent blog posts
 
 <!--START_SECTION:feed-->
+* [Fuzzing .NET libraries with SharpFuzz and libFuzzer](https:&#x2F;&#x2F;www.meziantou.net&#x2F;fuzzing-dotnet-libraries-with-sharpfuzz.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Generating QR codes and barcodes in .NET](https:&#x2F;&#x2F;www.meziantou.net&#x2F;generating-qr-codes-and-barcodes-in-dotnet.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Rotating, skewing, and filtering images](https:&#x2F;&#x2F;www.meziantou.net&#x2F;rotating-skewing-and-filtering-images.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Drawing shapes and text on images](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-drawing-shapes-and-text-on-images.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
@@ -22,7 +23,6 @@ In addition to my professional work, I'm highly involved in the tech community. 
 * [Adding custom OpenTelemetry spans so an AI agent can see inside a request](https:&#x2F;&#x2F;www.meziantou.net&#x2F;adding-custom-opentelemetry-spans-so-an-ai-agent-can-see-inside-a-request.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Diagnosing latency under load from Aspire metrics with an AI agent](https:&#x2F;&#x2F;www.meziantou.net&#x2F;diagnosing-latency-under-load-from-aspire-metrics-with-an-ai-agent.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Following a slow request across services with Aspire and an AI agent](https:&#x2F;&#x2F;www.meziantou.net&#x2F;following-a-slow-request-across-services-with-aspire-and-an-ai-agent.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
-* [Finding slow requests with Aspire and an AI agent](https:&#x2F;&#x2F;www.meziantou.net&#x2F;finding-slow-requests-with-aspire-and-an-ai-agent.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 <!--END_SECTION:feed-->
 
 [Checkout out my complete list of blog entries!](https://www.meziantou.net/archives.htm)
