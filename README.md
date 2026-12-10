@@ -13,6 +13,7 @@ In addition to my professional work, I'm highly involved in the tech community. 
 #### 📗 Recent blog posts
 
 <!--START_SECTION:feed-->
+* [Creating charts as SVG, images, and PDF](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-creating-charts-as-svg-images-and-pdf.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Drawing Mermaid and Graphviz diagrams in .NET](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-drawing-mermaid-and-graphviz-diagrams-in-dotnet.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Fuzzing .NET libraries with SharpFuzz and libFuzzer](https:&#x2F;&#x2F;www.meziantou.net&#x2F;fuzzing-dotnet-libraries-with-sharpfuzz.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Generating QR codes and barcodes in .NET](https:&#x2F;&#x2F;www.meziantou.net&#x2F;generating-qr-codes-and-barcodes-in-dotnet.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
@@ -22,7 +23,6 @@ In addition to my professional work, I'm highly involved in the tech community. 
 * [Image processing in .NET without native dependencies](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-image-processing-in-dotnet-without-native-dependencies.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Running tests on a Windows machine over SSH with an AI agent](https:&#x2F;&#x2F;www.meziantou.net&#x2F;running-tests-on-a-windows-machine-over-ssh-with-an-ai-agent.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Adding custom OpenTelemetry spans so an AI agent can see inside a request](https:&#x2F;&#x2F;www.meziantou.net&#x2F;adding-custom-opentelemetry-spans-so-an-ai-agent-can-see-inside-a-request.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
-* [Diagnosing latency under load from Aspire metrics with an AI agent](https:&#x2F;&#x2F;www.meziantou.net&#x2F;diagnosing-latency-under-load-from-aspire-metrics-with-an-ai-agent.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 <!--END_SECTION:feed-->
 
 [Checkout out my complete list of blog entries!](https://www.meziantou.net/archives.htm)
