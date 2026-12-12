@@ -13,6 +13,7 @@ In addition to my professional work, I'm highly involved in the tech community. 
 #### 📗 Recent blog posts
 
 <!--START_SECTION:feed-->
+* [Rendering HTML to images and PDF with a headless browser written in .NET](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-rendering-html-to-images-and-pdf-without-a-browser.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [A headless browser written in .NET](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-running-a-browser-engine-in-dotnet.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Creating charts as SVG, images, and PDF](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-creating-charts-as-svg-images-and-pdf.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Drawing Mermaid and Graphviz diagrams in .NET](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-drawing-mermaid-and-graphviz-diagrams-in-dotnet.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
@@ -22,7 +23,6 @@ In addition to my professional work, I'm highly involved in the tech community. 
 * [Drawing shapes and text on images](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-drawing-shapes-and-text-on-images.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Reading, converting, and resizing images](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-reading-converting-and-resizing-images.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Image processing in .NET without native dependencies](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-image-processing-in-dotnet-without-native-dependencies.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
-* [Running tests on a Windows machine over SSH with an AI agent](https:&#x2F;&#x2F;www.meziantou.net&#x2F;running-tests-on-a-windows-machine-over-ssh-with-an-ai-agent.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 <!--END_SECTION:feed-->
 
 [Checkout out my complete list of blog entries!](https://www.meziantou.net/archives.htm)
