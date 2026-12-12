@@ -11,7 +11,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: JasonEtco/rss-to-readme@v1
+      - uses: JasonEtco/rss-to-readme@v1.3.0
         with:
           feed-url: https://www.meziantou.net/feed.rss
           readme-section: feed
