@@ -13,6 +13,7 @@ In addition to my professional work, I'm highly involved in the tech community. 
 #### 📗 Recent blog posts
 
 <!--START_SECTION:feed-->
+* [Testing ASP.NET Core and Blazor apps in a headless browser written in .NET](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-testing-asp-net-core-and-blazor-apps-in-a-dotnet-b.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Rendering HTML to images and PDF with a headless browser written in .NET](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-rendering-html-to-images-and-pdf-without-a-browser.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [A headless browser written in .NET](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-running-a-browser-engine-in-dotnet.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Creating charts as SVG, images, and PDF](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-creating-charts-as-svg-images-and-pdf.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
@@ -22,7 +23,6 @@ In addition to my professional work, I'm highly involved in the tech community. 
 * [Rotating, skewing, and filtering images](https:&#x2F;&#x2F;www.meziantou.net&#x2F;rotating-skewing-and-filtering-images.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Drawing shapes and text on images](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-drawing-shapes-and-text-on-images.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Reading, converting, and resizing images](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-reading-converting-and-resizing-images.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
-* [Image processing in .NET without native dependencies](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-image-processing-in-dotnet-without-native-dependencies.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 <!--END_SECTION:feed-->
 
 [Checkout out my complete list of blog entries!](https://www.meziantou.net/archives.htm)
