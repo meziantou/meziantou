@@ -13,6 +13,7 @@ In addition to my professional work, I'm highly involved in the tech community. 
 #### 📗 Recent blog posts
 
 <!--START_SECTION:feed-->
+* [Running JavaScript in .NET](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-running-javascript-in-dotnet.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Sanitizing untrusted HTML](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-sanitizing-untrusted-html.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Testing ASP.NET Core and Blazor apps in a headless browser written in .NET](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-testing-asp-net-core-and-blazor-apps-in-a-dotnet-b.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Rendering HTML to images and PDF with a headless browser written in .NET](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-rendering-html-to-images-and-pdf-without-a-browser.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
@@ -22,7 +23,6 @@ In addition to my professional work, I'm highly involved in the tech community. 
 * [Fuzzing .NET libraries with SharpFuzz and libFuzzer](https:&#x2F;&#x2F;www.meziantou.net&#x2F;fuzzing-dotnet-libraries-with-sharpfuzz.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Generating QR codes and barcodes in .NET](https:&#x2F;&#x2F;www.meziantou.net&#x2F;generating-qr-codes-and-barcodes-in-dotnet.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Rotating, skewing, and filtering images](https:&#x2F;&#x2F;www.meziantou.net&#x2F;rotating-skewing-and-filtering-images.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
-* [Drawing shapes and text on images](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-drawing-shapes-and-text-on-images.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 <!--END_SECTION:feed-->
 
 [Checkout out my complete list of blog entries!](https://www.meziantou.net/archives.htm)
