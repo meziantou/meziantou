@@ -13,6 +13,7 @@ In addition to my professional work, I'm highly involved in the tech community. 
 #### 📗 Recent blog posts
 
 <!--START_SECTION:feed-->
+* [Converting HTML to Markdown](https:&#x2F;&#x2F;www.meziantou.net&#x2F;convert-html-to-markdown-in-dotnet-with-meziantou-framework-htmltomarkdown.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Running WebAssembly modules in .NET](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-running-webassembly-modules-in-dotnet.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Running JavaScript in .NET](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-running-javascript-in-dotnet.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Sanitizing untrusted HTML](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-sanitizing-untrusted-html.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
@@ -22,7 +23,6 @@ In addition to my professional work, I'm highly involved in the tech community. 
 * [Creating charts as SVG, images, and PDF](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-creating-charts-as-svg-images-and-pdf.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Drawing Mermaid and Graphviz diagrams in .NET](https:&#x2F;&#x2F;www.meziantou.net&#x2F;exploring-meziantou-framework-drawing-mermaid-and-graphviz-diagrams-in-dotnet.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 * [Fuzzing .NET libraries with SharpFuzz and libFuzzer](https:&#x2F;&#x2F;www.meziantou.net&#x2F;fuzzing-dotnet-libraries-with-sharpfuzz.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
-* [Generating QR codes and barcodes in .NET](https:&#x2F;&#x2F;www.meziantou.net&#x2F;generating-qr-codes-and-barcodes-in-dotnet.htm?utm_medium&#x3D;social&amp;utm_source&#x3D;syndication)
 <!--END_SECTION:feed-->
 
 [Checkout out my complete list of blog entries!](https://www.meziantou.net/archives.htm)
