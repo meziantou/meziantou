@@ -4,7 +4,7 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/close-issues.yml':
-        - 'actions/stale@v10.4.0'
+        - 'actions/stale@v11.0.0'
     '.github/workflows/update-posts.yml':
         - 'actions/checkout@v7.0.1'
 dependencies:
@@ -13,8 +13,8 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/stale@v10.4.0':
-        ref: 'v10.4.0'
-        commit: 'sha1-1e223db275d687790206a7acac4d1a11bd6fe629'
+    'actions/stale@v11.0.0':
+        ref: 'v11.0.0'
+        commit: 'sha1-4391f3da665fdf50b6810c1a66712fb9ba21aa93'
         owner_id: 44036562
         repo_id: 200437066
