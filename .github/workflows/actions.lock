@@ -6,15 +6,15 @@ workflows:
     '.github/workflows/close-issues.yml':
         - 'actions/stale@v10.4.0'
     '.github/workflows/update-posts.yml':
-        - 'jasonetco/rss-to-readme@v1.3.0'
+        - 'actions/checkout@v7.0.1'
 dependencies:
+    'actions/checkout@v7.0.1':
+        ref: 'v7.0.1'
+        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
+        owner_id: 44036562
+        repo_id: 197814629
     'actions/stale@v10.4.0':
         ref: 'v10.4.0'
         commit: 'sha1-1e223db275d687790206a7acac4d1a11bd6fe629'
         owner_id: 44036562
         repo_id: 200437066
-    'jasonetco/rss-to-readme@v1.3.0':
-        ref: 'v1.3.0'
-        commit: 'sha1-a1daea7354236efd6b95d75e77b45f8a2dd88199'
-        owner_id: 10660468
-        repo_id: 267460014

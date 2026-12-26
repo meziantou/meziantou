@@ -11,10 +11,19 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: JasonEtco/rss-to-readme@v1.3.0
-        with:
-          feed-url: https://www.meziantou.net/feed.rss
-          readme-section: feed
-          max: 10
-          template: "* [{{ title }}]({{ link }})\n"
-          empty-commits: false
+      - uses: actions/checkout@v7.0.1
+      - name: Update the posts in the README
+        shell: pwsh
+        run: ./eng/update-posts.ps1
+      - name: Commit and push
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "No changes to commit"
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Updating the README!"
+          git push
